@@ -13,12 +13,14 @@ Procedure
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
 Circuit Diagram
 
+<img width="986" height="248" alt="image" src="https://github.com/user-attachments/assets/99b0f182-e404-4bca-8f77-457f53d6e3f6" />
 
 
 
 
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
+<img width="994" height="287" alt="image" src="https://github.com/user-attachments/assets/9e5e1fcf-2288-40e6-987c-b29dc09eb3ef" />
 
 
 
